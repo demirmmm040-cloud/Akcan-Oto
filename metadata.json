@@ -1,0 +1,6 @@
+{
+  "name": "Akcan Oto Tamir Özel Servis",
+  "description": "Gaziantep Şehitkamil Sanayi'de her türlü aracın tamir, bakım, bilgisayarlı arıza tespiti ve yedek parça hizmeti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
